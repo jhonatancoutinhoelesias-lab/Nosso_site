@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Nossas Memórias</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="img/logo.svg">
+</head>
+<body>
+
+<h1>Nossas Memórias 📸</h1>
+
+<section id="favoritos-section" class="favoritos-secao">
+    <h2>Favoritos ❤️</h2>
+    <div id="favoritosGrid" class="favoritos-grid">
+        <p class="nenhum-favorito">Nenhum favorito ainda. Salve as fotos que você mais gosta!</p>
+    </div>
+</section>
+
+<div class="galeria mural">
+
+    <div class="post" data-id="foto1">
+        <div class="post-header">
+            <div class="user-info">
+                <div class="avatar">💞</div>
+                <div>
+                    <strong>NossoMuseu</strong>
+                    <span>Memórias juntos</span>
+                </div>
+            </div>
+            <button class="share-btn" type="button">Compartilhar</button>
+        </div>
+        <div class="foto">
+            <img src="img/foto1.jpeg" alt="Nosso começo">
+        </div>
+        <div class="post-actions">
+            <button class="action-btn like-btn" type="button">❤️ <span class="like-count">0</span></button>
+            <button class="action-btn save-btn" type="button">⭐ Favorito</button>
+            <button class="action-btn comment-toggle-btn" type="button">💬 Comentários</button>
+        </div>
+        <div class="caption">Nosso começo com o coração acelerado.</div>
+        <div class="comments-section hidden">
+            <div class="comments-list"></div>
+            <form class="comment-form">
+                <input type="text" class="comment-input" placeholder="Escreva um comentário..." />
+                <button type="submit">Publicar</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="post" data-id="foto2">
+        <div class="post-header">
+            <div class="user-info">
+                <div class="avatar">💞</div>
+                <div>
+                    <strong>NossoMuseu</strong>
+                    <span>Passeio juntos</span>
+                </div>
+            </div>
+            <button class="share-btn" type="button">Compartilhar</button>
+        </div>
+        <div class="foto">
+            <img src="img/foto2.jpeg" alt="Passeio juntos">
+        </div>
+        <div class="post-actions">
+            <button class="action-btn like-btn" type="button">❤️ <span class="like-count">0</span></button>
+            <button class="action-btn save-btn" type="button">⭐ Favorito</button>
+            <button class="action-btn comment-toggle-btn" type="button">💬 Comentários</button>
+        </div>
+        <div class="caption">Um passeio leve com você.</div>
+        <div class="comments-section hidden">
+            <div class="comments-list"></div>
+            <form class="comment-form">
+                <input type="text" class="comment-input" placeholder="Escreva um comentário..." />
+                <button type="submit">Publicar</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="post" data-id="foto3">
+        <div class="post-header">
+            <div class="user-info">
+                <div class="avatar">💞</div>
+                <div>
+                    <strong>NossoMuseu</strong>
+                    <span>Noite especial</span>
+                </div>
+            </div>
+            <button class="share-btn" type="button">Compartilhar</button>
+        </div>
+        <div class="foto">
+            <img src="img/foto3.jpeg" alt="Noite especial">
+        </div>
+        <div class="post-actions">
+            <button class="action-btn like-btn" type="button">❤️ <span class="like-count">0</span></button>
+            <button class="action-btn save-btn" type="button">⭐ Favorito</button>
+            <button class="action-btn comment-toggle-btn" type="button">💬 Comentários</button>
+        </div>
+        <div class="caption">Noite especial sob as estrelas.</div>
+        <div class="comments-section hidden">
+            <div class="comments-list"></div>
+            <form class="comment-form">
+                <input type="text" class="comment-input" placeholder="Escreva um comentário..." />
+                <button type="submit">Publicar</button>
+            </form>
+        </div>
+    </div>
+
+
+    <div class="post" data-id="foto5">
+        <div class="post-header">
+            <div class="user-info">
+                <div class="avatar">💞</div>
+                <div>
+                    <strong>NossoMuseu</strong>
+                    <span>Aventura nossa</span>
+                </div>
+            </div>
+            <button class="share-btn" type="button">Compartilhar</button>
+        </div>
+        <div class="foto">
+            <img src="img/5.jpeg" alt="Aventura nossa">
+        </div>
+        <div class="post-actions">
+            <button class="action-btn like-btn" type="button">❤️ <span class="like-count">0</span></button>
+            <button class="action-btn save-btn" type="button">⭐ Favorito</button>
+            <button class="action-btn comment-toggle-btn" type="button">💬 Comentários</button>
+        </div>
+        <div class="caption">Aventuras e descobertas juntos.</div>
+        <div class="comments-section hidden">
+            <div class="comments-list"></div>
+            <form class="comment-form">
+                <input type="text" class="comment-input" placeholder="Escreva um comentário..." />
+                <button type="submit">Publicar</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="post" data-id="foto6">
+        <div class="post-header">
+            <div class="user-info">
+                <div class="avatar">💞</div>
+                <div>
+                    <strong>NossoMuseu</strong>
+                    <span>Abraços carinhosos</span>
+                </div>
+            </div>
+            <button class="share-btn" type="button">Compartilhar</button>
+        </div>
+        <div class="foto">
+            <img src="img/6.jpeg" alt="Memória carinhosa">
+        </div>
+        <div class="post-actions">
+            <button class="action-btn like-btn" type="button">❤️ <span class="like-count">0</span></button>
+            <button class="action-btn save-btn" type="button">⭐ Favorito</button>
+            <button class="action-btn comment-toggle-btn" type="button">💬 Comentários</button>
+        </div>
+        <div class="caption">Um abraço que aquece a alma.</div>
+        <div class="comments-section hidden">
+            <div class="comments-list"></div>
+            <form class="comment-form">
+                <input type="text" class="comment-input" placeholder="Escreva um comentário..." />
+                <button type="submit">Publicar</button>
+            </form>
+        </div>
+    </div>
+
+
+    <div class="post" data-id="foto8">
+        <div class="post-header">
+            <div class="user-info">
+                <div class="avatar">💞</div>
+                <div>
+                    <strong>NossoMuseu</strong>
+                    <span>Cliques espontâneos</span>
+                </div>
+            </div>
+            <button class="share-btn" type="button">Compartilhar</button>
+        </div>
+        <div class="foto">
+            <img src="img/8.jpeg" alt="Clique espontâneo">
+        </div>
+        <div class="post-actions">
+            <button class="action-btn like-btn" type="button">❤️ <span class="like-count">0</span></button>
+            <button class="action-btn save-btn" type="button">⭐ Favorito</button>
+            <button class="action-btn comment-toggle-btn" type="button">💬 Comentários</button>
+        </div>
+        <div class="caption">Esses momentos espontâneos marcam pra sempre.</div>
+        <div class="comments-section hidden">
+            <div class="comments-list"></div>
+            <form class="comment-form">
+                <input type="text" class="comment-input" placeholder="Escreva um comentário..." />
+                <button type="submit">Publicar</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="post" data-id="foto12">
+        <div class="post-header">
+            <div class="user-info">
+                <div class="avatar">💞</div>
+                <div>
+                    <strong>NossoMuseu</strong>
+                    <span>Momento doce</span>
+                </div>
+            </div>
+            <button class="share-btn" type="button">Compartilhar</button>
+        </div>
+        <div class="foto">
+            <img src="img/12.jpeg" alt="Momento doce">
+        </div>
+        <div class="post-actions">
+            <button class="action-btn like-btn" type="button">❤️ <span class="like-count">0</span></button>
+            <button class="action-btn save-btn" type="button">⭐ Favorito</button>
+            <button class="action-btn comment-toggle-btn" type="button">💬 Comentários</button>
+        </div>
+        <div class="caption">Momento doce 🍬</div>
+        <div class="comments-section hidden">
+            <div class="comments-list"></div>
+            <form class="comment-form">
+                <input type="text" class="comment-input" placeholder="Escreva um comentário..." />
+                <button type="submit">Publicar</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="post" data-id="foto13">
+        <div class="post-header">
+            <div class="user-info">
+                <div class="avatar">💞</div>
+                <div>
+                    <strong>NossoMuseu</strong>
+                    <span>Passeio especial</span>
+                </div>
+            </div>
+            <button class="share-btn" type="button">Compartilhar</button>
+        </div>
+        <div class="foto">
+            <img src="img/13.jpeg" alt="Passeio especial">
+        </div>
+        <div class="post-actions">
+            <button class="action-btn like-btn" type="button">❤️ <span class="like-count">0</span></button>
+            <button class="action-btn save-btn" type="button">⭐ Favorito</button>
+            <button class="action-btn comment-toggle-btn" type="button">💬 Comentários</button>
+        </div>
+        <div class="caption">Clique do nosso passeio especial.</div>
+        <div class="comments-section hidden">
+            <div class="comments-list"></div>
+            <form class="comment-form">
+                <input type="text" class="comment-input" placeholder="Escreva um comentário..." />
+                <button type="submit">Publicar</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="post" data-id="foto14">
+        <div class="post-header">
+            <div class="user-info">
+                <div class="avatar">💞</div>
+                <div>
+                    <strong>NossoMuseu</strong>
+                    <span>Noite de amor</span>
+                </div>
+            </div>
+            <button class="share-btn" type="button">Compartilhar</button>
+        </div>
+        <div class="foto">
+            <img src="img/14.jpeg" alt="Noite de amor">
+        </div>
+        <div class="post-actions">
+            <button class="action-btn like-btn" type="button">❤️ <span class="like-count">0</span></button>
+            <button class="action-btn save-btn" type="button">⭐ Favorito</button>
+            <button class="action-btn comment-toggle-btn" type="button">💬 Comentários</button>
+        </div>
+        <div class="caption">Noite que ficou para sempre.</div>
+        <div class="comments-section hidden">
+            <div class="comments-list"></div>
+            <form class="comment-form">
+                <input type="text" class="comment-input" placeholder="Escreva um comentário..." />
+                <button type="submit">Publicar</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="post" data-id="foto17">
+        <div class="post-header">
+            <div class="user-info">
+                <div class="avatar">💞</div>
+                <div>
+                    <strong>NossoMuseu</strong>
+                    <span>Abraço nosso</span>
+                </div>
+            </div>
+            <button class="share-btn" type="button">Compartilhar</button>
+        </div>
+        <div class="foto">
+            <img src="img/17.jpeg" alt="Abraço nosso">
+        </div>
+        <div class="post-actions">
+            <button class="action-btn like-btn" type="button">❤️ <span class="like-count">0</span></button>
+            <button class="action-btn save-btn" type="button">⭐ Favorito</button>
+            <button class="action-btn comment-toggle-btn" type="button">💬 Comentários</button>
+        </div>
+        <div class="caption">Abraço que diz tudo.</div>
+        <div class="comments-section hidden">
+            <div class="comments-list"></div>
+            <form class="comment-form">
+                <input type="text" class="comment-input" placeholder="Escreva um comentário..." />
+                <button type="submit">Publicar</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="post" data-id="foto19">
+        <div class="post-header">
+            <div class="user-info">
+                <div class="avatar">💞</div>
+                <div>
+                    <strong>NossoMuseu</strong>
+                    <span>Recordação boa</span>
+                </div>
+            </div>
+            <button class="share-btn" type="button">Compartilhar</button>
+        </div>
+        <div class="foto">
+            <img src="img/19.jpeg" alt="Recordação boa">
+        </div>
+        <div class="post-actions">
+            <button class="action-btn like-btn" type="button">❤️ <span class="like-count">0</span></button>
+            <button class="action-btn save-btn" type="button">⭐ Favorito</button>
+            <button class="action-btn comment-toggle-btn" type="button">💬 Comentários</button>
+        </div>
+        <div class="caption">Lembrança que aquece o coração.</div>
+        <div class="comments-section hidden">
+            <div class="comments-list"></div>
+            <form class="comment-form">
+                <input type="text" class="comment-input" placeholder="Escreva um comentário..." />
+                <button type="submit">Publicar</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="post" data-id="foto20">
+        <div class="post-header">
+            <div class="user-info">
+                <div class="avatar">💞</div>
+                <div>
+                    <strong>NossoMuseu</strong>
+                    <span>Memória linda</span>
+                </div>
+            </div>
+            <button class="share-btn" type="button">Compartilhar</button>
+        </div>
+        <div class="foto">
+            <img src="img/20.jpeg" alt="Memória linda">
+        </div>
+        <div class="post-actions">
+            <button class="action-btn like-btn" type="button">❤️ <span class="like-count">0</span></button>
+            <button class="action-btn save-btn" type="button">⭐ Favorito</button>
+            <button class="action-btn comment-toggle-btn" type="button">💬 Comentários</button>
+        </div>
+        <div class="caption">Memória linda do nosso jeito.</div>
+        <div class="comments-section hidden">
+            <div class="comments-list"></div>
+            <form class="comment-form">
+                <input type="text" class="comment-input" placeholder="Escreva um comentário..." />
+                <button type="submit">Publicar</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="post" data-id="foto21">
+        <div class="post-header">
+            <div class="user-info">
+                <div class="avatar">💞</div>
+                <div>
+                    <strong>NossoMuseu</strong>
+                    <span>Nosso melhor</span>
+                </div>
+            </div>
+            <button class="share-btn" type="button">Compartilhar</button>
+        </div>
+        <div class="foto">
+            <img src="img/21.jpeg" alt="Nosso melhor">
+        </div>
+        <div class="post-actions">
+            <button class="action-btn like-btn" type="button">❤️ <span class="like-count">0</span></button>
+            <button class="action-btn save-btn" type="button">⭐ Favorito</button>
+            <button class="action-btn comment-toggle-btn" type="button">💬 Comentários</button>
+        </div>
+        <div class="caption">O melhor de nós em um instante.</div>
+        <div class="comments-section hidden">
+            <div class="comments-list"></div>
+            <form class="comment-form">
+                <input type="text" class="comment-input" placeholder="Escreva um comentário..." />
+                <button type="submit">Publicar</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="post" data-id="foto23">
+        <div class="post-header">
+            <div class="user-info">
+                <div class="avatar">💞</div>
+                <div>
+                    <strong>NossoMuseu</strong>
+                    <span>Mais memórias</span>
+                </div>
+            </div>
+            <button class="share-btn" type="button">Compartilhar</button>
+        </div>
+        <div class="foto">
+            <img src="img/23.jpeg" alt="Mais memórias">
+        </div>
+        <div class="post-actions">
+            <button class="action-btn like-btn" type="button">❤️ <span class="like-count">0</span></button>
+            <button class="action-btn save-btn" type="button">⭐ Favorito</button>
+            <button class="action-btn comment-toggle-btn" type="button">💬 Comentários</button>
+        </div>
+        <div class="caption">Ainda tem tanta história pra escrever.</div>
+        <div class="comments-section hidden">
+            <div class="comments-list"></div>
+            <form class="comment-form">
+                <input type="text" class="comment-input" placeholder="Escreva um comentário..." />
+                <button type="submit">Publicar</button>
+            </form>
+        </div>
+    </div>
+
+
+    <div class="post" data-id="foto30">
+        <div class="post-header">
+            <div class="user-info">
+                <div class="avatar">💞</div>
+                <div>
+                    <strong>NossoMuseu</strong>
+                    <span>Abraço ao pôr do sol</span>
+                </div>
+            </div>
+            <button class="share-btn" type="button">Compartilhar</button>
+        </div>
+        <div class="foto">
+            <img src="img/30.jpeg" alt="Momento de abraço">
+        </div>
+        <div class="post-actions">
+            <button class="action-btn like-btn" type="button">❤️ <span class="like-count">0</span></button>
+            <button class="action-btn save-btn" type="button">⭐ Favorito</button>
+            <button class="action-btn comment-toggle-btn" type="button">💬 Comentários</button>
+        </div>
+        <div class="caption">Esse clique guarda um beijo que não esqueci 💖</div>
+        <div class="comments-section hidden">
+            <div class="comments-list"></div>
+            <form class="comment-form">
+                <input type="text" class="comment-input" placeholder="Escreva um comentário..." />
+                <button type="submit">Publicar</button>
+            </form>
+        </div>
+    </div>
+
+
+    <div class="post" data-id="video15">
+        <div class="post-header">
+            <div class="user-info">
+                <div class="avatar">💞</div>
+                <div>
+                    <strong>NossoMuseu</strong>
+                    <span>Risos em movimento</span>
+                </div>
+            </div>
+            <button class="share-btn" type="button">Compartilhar</button>
+        </div>
+        <div class="foto">
+            <video controls preload="metadata">
+                <source src="img/15.mp4" type="video/mp4">
+                Seu navegador não suporta vídeo.
+            </video>
+        </div>
+        <div class="post-actions">
+            <button class="action-btn like-btn" type="button">❤️ <span class="like-count">0</span></button>
+            <button class="action-btn save-btn" type="button">⭐ Favorito</button>
+            <button class="action-btn comment-toggle-btn" type="button">💬 Comentários</button>
+        </div>
+        <div class="caption">Pequenos vídeos que sempre nos fazem sorrir 😊</div>
+        <div class="comments-section hidden">
+            <div class="comments-list"></div>
+            <form class="comment-form">
+                <input type="text" class="comment-input" placeholder="Escreva um comentário..." />
+                <button type="submit">Publicar</button>
+            </form>
+        </div>
+    </div>
+
+</div>
+
+<!-- 📸 OVERLAY CORRETO (USADO NO JS) -->
+<div id="overlay">
+    <img id="imgExpandida">
+</div>
+
+<a class="voltar-flutuante" href="index.html">Página inicial</a>
+
+<div id="portal"></div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Nosso Museu 💖</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" href="../img/logo.svg">
+</head>
+
+<body>
+
+<!-- ⏳ LOADING -->
+<div id="loading">
+    <h2>Carregando nossa história... 💖</h2>
+</div>
+
+<!-- � FUNDO DE ESTRELAS -->
+<canvas id="estrelas"></canvas>
+
+<div class="page-shell">
+    <header class="hero-header">
+        <div class="brand-badge">
+            <span class="badge-heart">💖</span>
+            <div>
+                <strong>Nosso Museu</strong>
+            </div>
+        </div>
+        <button id="musicaBtn" class="music-btn" aria-label="Tocar música">🎵</button>
+    </header>
+
+    <main class="hero-panel">
+        <section class="hero-card neon-border">
+            <div class="hero-copy">
+                <span class="eyebrow">Nossa história, nosso espaço</span>
+                <h1>Cada momento com você vira memória viva ✨</h1>
+                <p class="hero-counter" id="contador"></p>
+                <p id="texto" class="hero-text">Essa história é feita de sorrisos, abraços e sonhos que a gente constrói juntos.</p>
+                <div class="hero-actions">
+                    <a href="galeria.html" class="botao primary">Ver nossas memórias 💖</a>
+                    <button class="botao secondary" onclick="mostrarFinal()">💖 Surpresa</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <img src="../img/30.jpeg" alt="Foto 30" style="width:100%; border-radius: 24px; object-fit: cover; max-height: 360px;">
+                    <div class="visual-info" style="padding-top: 18px;">
+                        <p>Essa história é só nossa, cada dia mais bonita e única.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="interaction-panel">
+        <div class="carta" onclick="abrirCarta()">💌 Clique para abrir</div>
+        <div id="mensagem" class="mensagem">Você é a melhor parte da minha vida ❤️</div>
+    </div>
+
+    <p class="aviso">⏳ Aguarde... nossa história ainda está sendo construída</p>
+    <div id="alerta" class="alerta">💖 Esse site é só pra gente 💖</div>
+</div>
+
+<div id="final" class="final">
+    <h2>Obrigado por fazer parte da minha vida ❤️</h2>
+    <p>Essa é só mais uma página da nossa história...</p>
+</div>
+
+<div id="portal"></div>
+
+<!-- 📸 OVERLAY DA IMAGEM (USADO NO JS) -->
+<div id="overlay">
+    <img id="imgExpandida">
+</div>
+
+<!-- 📜 SCRIPT -->
+<script src="../js/script.js"></script>
+
+</body>
+</html>
